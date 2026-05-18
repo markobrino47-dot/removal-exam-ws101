@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Side Navigation Bar -->
+    <nav class="sidebar">
+        <ul class="nav-list">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Mark O.Obrino</h1>
+            <p class="title">Full Stack Web Developer & Software Engineer</p>
+            <a href="#contact" class="cta-button">Get In Touch</a>
+        </div>
+    </header>
+
+    <!-- Professional Summary -->
+    <section id="about" class="about">
+        <h2>About</h2>
+        <p>
+            I'm a web developer with 4 years of experience building responsive and user-friendly applications. 
+            I specialize in React and Node.js, and I enjoy creating clean, efficient code that solves real problems.
+        </p>
+    </section>
+
+    <!-- Work Experience -->
+    <section id="experience" class="experience">
+        <h2>Experience</h2>
+        <div class="job-entry">
+            <h3>Web Developer</h3>
+            <p class="company">TechVision Solutions | 2020 - Present</p>
+            <ul>
+                <li>Developed and maintained full stack applications using React, Node.js, and MongoDB for diverse client base</li>
+                <li>Implemented responsive UI components with TypeScript, reducing bug reports by 30%</li>
+                <li>Optimized database queries and API endpoints, improving application load time by 25%</li>
+            </ul>
+        </div>
+        <div class="job-entry">
+            <h3>Junior Frontend Developer</h3>
+            <p class="company">Creative Digital Agency | 2018 - 2020</p>
+            <ul>
+                <li>Built responsive websites and web applications using HTML5, CSS3, and JavaScript</li>
+                <li>Collaborated with design team to convert mockups into functional, pixel-perfect interfaces</li>
+                <li>Fixed bugs and improved code maintainability through refactoring and documentation</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="education">
+        <h2>Education</h2>
+        <div class="education-entry">
+            <h3>Bachelor of Science in Computer Science</h3>
+            <p class="institution">State University</p>
+            <p class="graduation">Graduation: 2018</p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+            <li>JavaScript / TypeScript</li>
+            <li>React & Next.js</li>
+            <li>Node.js & Express</li>
+            <li>HTML5 & CSS3</li>
+            <li>RESTful APIs</li>
+            <li>SQL & NoSQL Databases</li>
+        </ul>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <form class="contact-form">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="submit-button">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Mark O. Obrino. All rights reserved.</p>
+        <nav class="footer-nav">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </footer>
+</body>
+</html>
